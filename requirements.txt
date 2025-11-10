@@ -1,0 +1,11 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python
+# azure-monitor-opentelemetry
+
+azure-functions
+azurefunctions-extensions-bindings-blob>=1.1.1
+paramiko>=3.0.0
+# Included for local test upload script (not required by the function itself)
+azure-storage-blob>=12.0.0
+
+requests>=2.0.0

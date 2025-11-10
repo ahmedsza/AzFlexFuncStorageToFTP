@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "AzureWebJobsStorageConnectionString",
+    "fdc3b0_STORAGE": "STORAGEACCOUNT_CONNECTION_STRING",
+    "SFTP_HOST": "SFTP_HOST",
+    "SFTP_PORT": "22",
+    "SFTP_USER": "SFTP_USER",
+    "SFTP_PASSWORD": "SFTP_PASSWORD"
+  }
+}
